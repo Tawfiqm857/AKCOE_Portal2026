@@ -34,8 +34,7 @@ function Landing() {
           <div>
             <span className="inline-block rounded-full bg-white/10 border border-white/20 px-3 py-1 text-xs uppercase tracking-widest">Est. Excellence in Teacher Education</span>
             <h1 className="mt-5 font-serif text-4xl md:text-6xl font-bold leading-tight">
-              A modern portal for a <span className="text-gradient-gold">world-class</span> college
-            </h1>
+              Aminu Kano<span className="text-gradient-gold">College of Education</span> Management Portal            </h1>
             <p className="mt-5 text-lg text-white/80 max-w-xl">
               Register courses, upload results, track approvals, view your CGPA and manage the academic
               life of Aminu Kano College of Education — all in one secure place.
